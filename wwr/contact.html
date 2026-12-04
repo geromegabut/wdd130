@@ -65,17 +65,17 @@
 
                         <div class="radio-options">
                             <label>
-                                <input type="radio" name="purpose">
+                                <input type="radio" id="general" name="purpose" value="general" required>
                                 General Inquiry
                             </label>
 
                             <label>
-                                <input type="radio" name="purpose">
+                                <input type="radio" id="reservation" name="purpose" value="reservation">
                                 Reservation Question
                             </label>
 
                             <label>
-                                <input type="radio" name="purpose">
+                                <input type="radio" id="suggestion" name="purpose" value="suggestion">
                                 Website Suggestion
                             </label>
                         </div>
@@ -83,7 +83,7 @@
 
                     <div class="message-text">
                         <label for="message">Message</label>
-                        <textarea id="message" placeholder="Type here"></textarea>
+                        <textarea id="message" name="message" placeholder="Type here"></textarea>
                     </div>
                     <label class="checkbox">
                         <input type="checkbox">
