@@ -1,8 +1,8 @@
 /* Main content */
 :root {
     --primary-color: #000000;
-    --secondary-color: #beb1a5;
-    --accent1-color: #ff7c35;
+    --secondary-color: #898989;
+    --accent1-color: #000000;
     --accent2-color: #000000;
     --heading-font: Georgia, "Times New Roman", serif;
     --body-font: Arial, Helvetica, sans-serif;
@@ -22,39 +22,37 @@ body {
     color: var(--accent2-color);
 }
 
-/* Header, Main, and Footer */
-header,
-main,
-footer {
-    width: 840px;
-    margin: 0 auto;
-
-}
-
 /* Headings */
 h1,
 h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
+    text-align: center;
 }
 
-/* Navigation, Paragraphs, Sections, and Articles */
-nav,
-p,
-section,
-article {
+/* Header, Main, and Footer */
+header,
+main,
+footer {
+    max-width: 840px;
+    margin: 0 auto;
+    width: calc(100% - 32px);
+
+}
+
+/* NAVIGATION */
+
+nav {
     margin: 16px;
     padding: 8px;
-
 }
 
-/* Navigation */
 nav ul {
     display: flex;
     justify-content: space-around;
     align-items: center;
     list-style: none;
-
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -65,12 +63,12 @@ nav a {
 
 }
 
-/* Header */
+/* HEADER */
 header {
     display: grid;
     grid-template-columns: 120px 1fr;
     align-items: center;
-
+    margin: 1rem auto;
 }
 
 header img {
@@ -78,32 +76,10 @@ header img {
     height: auto;
 }
 
-/* Social Media Links */
-.socialmedia {
-    display: flex;
-    justify-content: flex-end;
-    gap: 10px;
-}
+/* HERO SECTION */
 
-.socialmedia a {
-    display: inline-block;
-}
-
-.socialmedia img {
-    width: 40px;
-    height: auto;
-
-}
-
-/* Hero Section */
 .hero {
     position: relative;
-}
-
-.hero h1 {
-    position: absolute;
-    color: #ffffff;
-    text-align: center;
 }
 
 .hero img {
@@ -112,8 +88,14 @@ header img {
     height: auto;
 }
 
-/* Hero Heading */
-h1 {
+.hero article img {
+    float: right;
+    width: 125px;
+    margin: 0 0 2.5px;
+    border: 2px solid var(--primary-color);
+}
+
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -124,28 +106,22 @@ h1 {
     color: #fff;
 }
 
-/* Hero Article */
 .hero article {
     position: absolute;
-    top: 200px;
-    left: 20px;
+    bottom: 230px;
+    left: 10px;
     right: 20px;
     background-color: var(--secondary-color);
-    color: #000;
+    color: #ffffff;
     opacity: 0.9;
+    padding: 1rem;
 }
 
-.hero article img {
-    float: right;
-    width: 125px;
-    margin: 0 0 10px 10px;
-    border: 2px solid var(--primary-color);
-}
-
-/* Sections */
+/* SECTION */
 section {
-    border: 1px solid var(--accent1-color);
-    margin-top: 20px;
+    border: 1px solid var(--border-color);
+    margin: 16px;
+    padding: 16px;
 }
 
 /* History Section */
@@ -158,16 +134,23 @@ section {
 
 .history h2 {
     grid-column: 1/4;
-    text-align: center;
 }
 
 .history img {
     width: 100%;
     height: auto;
+    border: 2px solid var(--primary-color);
 }
 
-/* Adventures Section */
+/* ADVENTURE SECTION */
 .adventures {
+    position: relative;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.adventures-images {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -182,6 +165,7 @@ section {
 .adventures img {
     width: 100%;
     height: auto;
+
 }
 
 .adventures figcaption {
@@ -189,8 +173,174 @@ section {
     font-weight: bold;
 }
 
+/* CONTACT PAGE*/
+
+.contact-info {
+    text-align: center;
+    border: none;
+    margin: 0;
+    padding: 8px;
+}
+
+.contact-info p {
+    margin: 10px;
+}
+
+/* Map and Form Layout */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+    margin: 16px 0;
+}
+
+.map {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.map iframe {
+    display: block;
+    height: 300px;
+    width: 450px;
+    border: 0;
+}
+
+/* Contact Form */
+.contact-form {
+    border: none;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: none;
+}
+
+.contact-form button {
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: #d75b08;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.fullname-form,
+.email-form {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+
+}
+
+.select-purpose {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+    border: none;
+    padding: 0;
+}
+
+.select-purpose legend {
+    float: left;
+    width: 65px;
+    padding: 0;
+}
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.radio-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.message-text {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+}
+
+.message-text textarea {
+    width: 100%;
+    padding: 8px;
+    font-family: var(--body-font);
+    resize: vertical;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* EMPLOYEE PROFILE */
+
+.employees {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    text-align: center;
+    position: relative;
+    border: 1px solid var(--accent1-color);
+}
+
+.employees h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.employees figure {
+    text-align: center;
+}
+
+.employees img {
+    display: block;
+    width: 110px;
+    height: 90px;
+    object-fit: cover;
+    margin: 0 auto 8px;
+    border: 1px solid var(--accent1-color);
+}
+
+.employees figcaption {
+    font-weight: bold;
+}
+
+/* FOOTER SECTION */
 footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background-color: rgb(0, 0, 0);
+    color: #f96b05;
+    opacity: 0.9;
+    height: 60px;
+    padding-left: 10px;
+
+}
+
+.socialmedia {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.socialmedia img {
+    width: 40px;
+    height: auto;
 }
