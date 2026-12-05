@@ -76,6 +76,109 @@ header img {
     height: auto;
 }
 
+/* HOME HERO SECTION */
+
+.hero form {
+    position: absolute;
+    bottom: 250px;
+    left: 10px;
+    right: 20px;
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    opacity: 0.7;
+    padding: 0.7rem;
+    font-weight: bolder;
+}
+
+.home-login {
+    width: 400px;
+    left: 50%;
+    top: 50%;
+    min-width: 0;
+    padding: 18px;
+    border-radius: 4px;
+    font-size: 1rem;
+    height: 150px;
+    align-content: center;
+    text-align: center;
+    margin: auto;
+
+}
+
+.home-login button {
+    margin-top: 20px;
+}
+
+.home-login p {
+    margin-bottom: 20px;
+    margin: auto;
+}
+
+.adventure-begin {
+    text-align: center;
+}
+
+.home-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 30px 16px;
+    padding: 20px;
+}
+
+.home-content article {
+    text-align: center;
+    padding: 10px;
+}
+
+.home-content img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 18px;
+    border-radius: 20px;
+}
+
+.home-content article h2 {
+    margin-bottom: 14px;
+    line-height: 1.4;
+    color: #aa4700;
+}
+
+.home-content article p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Home Page Call to Action */
+.home-content > h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.home-content > p {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.home-content > p a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 6px;
+}
+
+.home-content > p a:hover {
+    background-color: var(--primary-color);
+}
+
 /* HERO SECTION */
 
 .hero {
@@ -108,13 +211,13 @@ header img {
 
 .hero article {
     position: absolute;
-    bottom: 230px;
+    bottom: 180px;
     left: 10px;
     right: 20px;
     background-color: var(--secondary-color);
     color: #ffffff;
-    opacity: 0.9;
-    padding: 1rem;
+    opacity: 0.7;
+    padding: 0.7rem;
 }
 
 /* SECTION */
@@ -205,6 +308,8 @@ section {
     display: block;
     width: 100%;
     height: 250px;
+    border: none;
+
 }
 
 /* Contact Form */
