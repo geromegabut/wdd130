@@ -3,7 +3,7 @@
     --primary-color: #000000;
     --secondary-color: #898989;
     --accent1-color: #000000;
-    --accent2-color: #000000;
+    --accent2-color: #5d2800;
     --heading-font: Georgia, "Times New Roman", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -19,7 +19,7 @@
 /* Body */
 body {
     font-family: var(--body-font);
-    color: var(--accent2-color);
+    color: var(--accent1-color);
 }
 
 /* Headings */
@@ -64,10 +64,9 @@ nav a {
 }
 
 nav a:hover {
-    padding: 12px;
+    padding: 5px;
     border-radius: 5px;
-    background-color: #aa4700;
-
+    background-color: var(--accent2-color)
 }
 
 /* HEADER */
@@ -339,7 +338,7 @@ section {
 .contact-form button {
     padding: 10px;
     background-color: var(--primary-color);
-    color: #d75b08;
+    color: var(--accent2-color);
     border: none;
     font-weight: bold;
     cursor: pointer;
@@ -560,7 +559,7 @@ section {
 }
 
 .trip-table tbody td:last-child {
-    color: #f96b05;
+    color: var(--accent2-color);
     font-weight: bold;
 }
 
@@ -569,8 +568,8 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: rgb(0, 0, 0);
-    color: #f96b05;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
     opacity: 0.9;
     height: 60px;
     padding-left: 10px;
