@@ -338,8 +338,7 @@ section {
 .contact-form button {
     padding: 10px;
     background-color: var(--primary-color);
-    color: var(--accent2-color);
-    border: none;
+    color: white;
     font-weight: bold;
     cursor: pointer;
 }
@@ -569,7 +568,7 @@ footer {
     justify-content: space-between;
     align-items: center;
     background-color: var(--accent1-color);
-    color: var(--accent2-color);
+    color: white;
     opacity: 0.9;
     height: 60px;
     padding-left: 10px;
